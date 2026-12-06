@@ -1,0 +1,22 @@
+{
+  "wheel_id": 1129,
+  "structure": "umbrella",
+  "slug": "electricianmorayfield-152",
+  "project": "electrical-services-morayfield-before-you-start-794ccd3609f6388",
+  "parent_t1_ref": "electricianmorayfield-002",
+  "node_role": "buffer",
+  "money_target": "electricianmorayfield.au",
+  "primary_kw": "electrical services morayfield before you start",
+  "intended_url": "https://sitesau.github.io/electricianmorayfield-152/",
+  "tier": "T2",
+  "writeback_nonce": "8aaaf34ad78ee793",
+  "links": [
+    {
+      "target_url": "https://electrical-services-morayfield-electricianmorayfield-002-fce2b2.gitlab.io/",
+      "anchor": "the full guide",
+      "rel": "follow",
+      "target_type": "cloud",
+      "anchor_type": "generic"
+    }
+  ]
+}
